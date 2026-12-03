@@ -2,6 +2,8 @@
 
 An RFID-based student attendance management system built using **Arduino, RC522 RFID Reader, 16x2 LCD Display, and DS1307 RTC Module**. The system identifies students using RFID cards, records their attendance with the current date and time, and sends the attendance data to the Serial Monitor in CSV format, making it easy to export into Microsoft Excel.
 
+![RFID Attendance System](images/rfid.jpg)
+
 ## Features
 
 - **RFID-Based Identification:** Detects and identifies students using unique RFID card UIDs.
@@ -64,6 +66,8 @@ An RFID-based student attendance management system built using **Arduino, RC522 
 | GND | GND |
 
 **Note:** Ensure that the LCD contrast circuit is compatible with your display and that the LCD and RTC share a common ground with the Arduino.
+
+![RFID Attendance System Architecture](images/architecture.png)
 
 ## Required Arduino Libraries
 
